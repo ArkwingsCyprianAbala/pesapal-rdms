@@ -183,11 +183,6 @@ These limitations are intentional to keep the project educational.
 AI tools were used for guidance and explanations.
 All code was written, tested, and fully understood by the author.
 
----
-
-## License
-
-MIT License
 
 ---
 
