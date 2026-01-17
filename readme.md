@@ -63,7 +63,7 @@ pesapal-rdms/
 
 1. Clone the repository
 
-git clone https://github.com/your-username/pesapal-rdms.git  
+git clone https://github.com/ArkwingsCyprianAbala/pesapal-rdms.git  
 cd pesapal-rdms
 
 2. Create and activate a virtual environment
