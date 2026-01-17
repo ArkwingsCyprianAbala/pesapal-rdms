@@ -1,0 +1,8 @@
+{
+    "columns": {
+        "id": "INT",
+        "name": "TEXT"
+    },
+    "primary_key": "id",
+    "unique": []
+}
